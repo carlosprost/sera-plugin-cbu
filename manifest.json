@@ -1,0 +1,10 @@
+{
+  "id": "sera-plugin-cbu",
+  "name": "Validador de CBU Bancario 🏦",
+  "version": "1.0.0",
+  "description": "Valida la integridad de cuentas bancarias (CBU de 22 dígitos) en Argentina, detecta el banco emisor y formatea las celdas.",
+  "author": "WolfTeI",
+  "icon": "account_balance",
+  "entry": "dist/index.js",
+  "style": "dist/style.css"
+}

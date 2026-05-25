@@ -1,0 +1,53 @@
+/* ============================================================
+   ESTILOS PARA VALIDADOR DE CBU BANCARIO 🏦 (SERA v4)
+   ============================================================ */
+
+.badge-cbu-valido {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: rgba(16, 185, 129, 0.05);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.cbu-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cbu-bank-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #34d399;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cbu-formatted-number {
+  font-family: 'Courier New', monospace;
+  font-size: 0.76rem;
+  color: var(--sera-text-color, #e2e8f0);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.badge-cbu-invalido {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(244, 63, 94, 0.08);
+  border: 1px solid rgba(244, 63, 94, 0.25);
+  color: #fb7185;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 0.78rem;
+  box-shadow: 0 0 6px rgba(244, 63, 94, 0.05);
+}
