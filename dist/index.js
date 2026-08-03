@@ -199,8 +199,6 @@
     }
   });
 
-  // Notificación de carga
-  api.env.showNotification('🧩 Validador de CBU Bancario cargado correctamente', 'info');
   console.log('[Validador CBU] Plugin inicializado correctamente ✅');
 
 })();
